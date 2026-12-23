@@ -2,7 +2,7 @@
 
 **AI engineer · Software engineer** · İzmir, Türkiye
 
-I'm Onur Ergüden, an AI engineer. I build LLM applications end to end: retrieval, tool-calling agents with LangGraph and MCP, and the software around them. Software & AI Engineer at [Future is Now](https://github.com/future-is-now-ai) and, in parallel, AI instructor at ASTRO8 AI Academy, where I teach IT teams at large companies from LLM fundamentals to agentic development with Claude Code and Codex. My research on drinking-water safety was accepted by IJEA.
+I'm Onur Ergüden, an AI engineer. I build LLM applications end to end: retrieval, tool-calling agents with LangGraph and MCP, and the software around them. Software & AI Engineer at [Future is Now](https://github.com/future-is-now-ai) and, in parallel, AI instructor at ASTRO8 AI Academy, where I teach IT teams at large companies from LLM fundamentals to agentic development with Claude Code and Codex. Our [research on drinking-water safety](https://doi.org/10.66160/ijea.1909728) was published in IJEA.
 
 [Portfolio & case studies](https://onurerguden.dev) · [LinkedIn](https://www.linkedin.com/in/onurerguden/) · [Email](mailto:onurerguden5@gmail.com)
 
@@ -170,7 +170,7 @@ I'm Onur Ergüden, an AI engineer. I build LLM applications end to end: retrieva
 
 **Google AI & Technology Academy graduate**, 2026 · Deep Learning training
 
-Co-author of *Two-layered Artificial Intelligence System to Assess and Forecast the Safety Level of Drinking Water Resources*. [Research context and current status](https://onurerguden.dev/en/research).
+Co-author of [Two-layered artificial intelligence system to assess and forecast the safety level of drinking water resources](https://dergipark.org.tr/en/pub/ijea/article/1909728). *International Journal of Engineering Approaches*, 3(2), 12–19. 21 December 2026. [DOI 10.66160/ijea.1909728](https://doi.org/10.66160/ijea.1909728) · [Research overview](https://onurerguden.dev/en/research)
 
 Turkish (native) · English (C1)
 
