@@ -170,7 +170,7 @@ I'm Onur Ergüden, an AI engineer. I build LLM applications end to end: retrieva
 
 **Google AI & Technology Academy graduate**, 2026 · Deep Learning training
 
-Co-author of [Two-layered artificial intelligence system to assess and forecast the safety level of drinking water resources](https://dergipark.org.tr/en/pub/ijea/article/1909728). *International Journal of Engineering Approaches*, 3(2), 12–19. 21 December 2026. [DOI 10.66160/ijea.1909728](https://doi.org/10.66160/ijea.1909728) · [Research overview](https://onurerguden.dev/en/research)
+Co-author of [Two-layered artificial intelligence system to assess and forecast the safety level of drinking water resources](https://dergipark.org.tr/en/pub/ijea/article/1909728). *International Journal of Engineering Approaches*, 3(2), 12–19. 21 December 2026. [DOI 10.66160/ijea.1909728](https://doi.org/10.66160/ijea.1909728) · [Research overview](https://onurerguden.dev/en/research) · [Google Scholar](https://scholar.google.com/citations?user=R-zan3cAAAAJ) · [ORCID](https://orcid.org/0009-0001-3636-483X) · [DergiPark profile](https://dergipark.org.tr/en/pub/@onur-erguden)
 
 Turkish (native) · English (C1)
 
