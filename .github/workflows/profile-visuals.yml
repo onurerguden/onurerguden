@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [.github/workflows/profile-visuals.yml, scripts/prepare_snake.py, scripts/prepare_cards.py]
+    paths: [.github/workflows/profile-visuals.yml, scripts/prepare_snake.py, scripts/prepare_cards.py, scripts/desk.py, scripts/pixels.py, "assets/stack/*.svg"]
 
 concurrency:
   group: profile-visuals
@@ -84,11 +84,14 @@ jobs:
       - name: Give the snake character and growth
         run: python3 scripts/prepare_snake.py
 
+      - name: Compose the desk with the latest contribution route
+        run: python3 scripts/desk.py
+
       - name: Save generated visuals
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/activity-*.svg assets/code-languages-*.svg assets/contribution-snake-*.svg
+          git add assets/desk-*.svg assets/activity-*.svg assets/code-languages-*.svg assets/contribution-snake-*.svg
           if git diff --cached --quiet; then
             exit 0
           fi
