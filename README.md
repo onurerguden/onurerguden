@@ -1,139 +1,98 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/desk-dark.svg">
+  <img src="assets/desk-light.svg" width="100%" alt="My desk in İzmir. A snake follows my GitHub contributions on the ultrawide, Claude and Codex share the vertical display, and a ginger cat sleeps beside my MacBook.">
+</picture>
+
 # Onur Ergüden
 
-**AI engineer · Software engineer** · İzmir, Türkiye
+I build AI applications at [Future is Now](https://github.com/future-is-now-ai), from retrieval with Qdrant to agents that use tools through MCP. I also teach engineering teams how to work with Claude Code and Codex at ASTRO8 AI Academy.
 
-I'm Onur Ergüden, an AI engineer. I build LLM applications end to end: retrieval, tool-calling agents with LangGraph and MCP, and the software around them. Software & AI Engineer at [Future is Now](https://github.com/future-is-now-ai) and, in parallel, AI instructor at ASTRO8 AI Academy, where I teach IT teams at large companies from LLM fundamentals to agentic development with Claude Code and Codex. Our [research on drinking-water safety](https://doi.org/10.66160/ijea.1909728) was published in IJEA.
+**Publication** · I’m the first author of [Two-layered artificial intelligence system to assess and forecast the safety level of drinking water resources](https://doi.org/10.66160/ijea.1909728), published in *International Journal of Engineering Approaches* (2026).
 
-[Portfolio & case studies](https://onurerguden.dev) · [LinkedIn](https://www.linkedin.com/in/onurerguden/) · [Email](mailto:onurerguden5@gmail.com)
+<p align="center"><img src="assets/stack/ai.svg" width="161" alt="AI &amp; agents"></p>
 
-
-**Languages & markup**
-
-<p>
-  <img src="assets/badges/python.svg" height="28" alt="Python">
-  <img src="assets/badges/typescript.svg" height="28" alt="TypeScript">
-  <img src="assets/badges/javascript.svg" height="28" alt="JavaScript">
-  <img src="assets/badges/java.svg" height="28" alt="Java">
-  <img src="assets/badges/kotlin.svg" height="28" alt="Kotlin">
-  <img src="assets/badges/dart.svg" height="28" alt="Dart">
-  <img src="assets/badges/c.svg" height="28" alt="C">
-  <img src="assets/badges/cplusplus.svg" height="28" alt="C++">
-  <img src="assets/badges/csharp.svg" height="28" alt="C#">
-  <img src="assets/badges/html.svg" height="28" alt="HTML">
-  <img src="assets/badges/css.svg" height="28" alt="CSS">
-  <img src="assets/badges/sql.svg" height="28" alt="SQL">
-  <img src="assets/badges/sap-abap.svg" height="28" alt="SAP ABAP">
-  <img src="assets/badges/shell.svg" height="28" alt="Shell">
+<p align="center">
+  <img src="assets/stack/langchain.svg" width="40" height="40" alt="LangChain" title="LangChain">
+  <img src="assets/stack/langgraph.svg" width="40" height="40" alt="LangGraph" title="LangGraph">
+  <img src="assets/stack/qdrant.svg" width="40" height="40" alt="Qdrant" title="Qdrant">
+  <img src="assets/stack/mcp.svg" width="40" height="40" alt="MCP" title="MCP">
+  <img src="assets/stack/openai.svg" width="40" height="40" alt="OpenAI" title="OpenAI">
+  <img src="assets/stack/anthropic.svg" width="40" height="40" alt="Anthropic" title="Anthropic">
+  <img src="assets/stack/gemini.svg" width="40" height="40" alt="Gemini" title="Gemini">
+  <img src="assets/stack/huggingface.svg" width="40" height="40" alt="Hugging Face" title="Hugging Face">
+  <img src="assets/stack/ollama.svg" width="40" height="40" alt="Ollama" title="Ollama">
 </p>
 
-**AI & data**
+<p align="center"><img src="assets/stack/machine.svg" width="294" alt="Machine learning &amp; data"></p>
 
-<p>
-  <img src="assets/badges/langchain.svg" height="28" alt="LangChain">
-  <img src="assets/badges/langgraph.svg" height="28" alt="LangGraph">
-  <img src="assets/badges/qdrant.svg" height="28" alt="Qdrant">
-  <img src="assets/badges/faiss.svg" height="28" alt="FAISS">
-  <img src="assets/badges/openai-api.svg" height="28" alt="OpenAI API">
-  <img src="assets/badges/anthropic-api.svg" height="28" alt="Anthropic API">
-  <img src="assets/badges/gemini.svg" height="28" alt="Gemini">
-  <img src="assets/badges/mcp.svg" height="28" alt="MCP">
-  <img src="assets/badges/hugging-face.svg" height="28" alt="Hugging Face">
-  <img src="assets/badges/ollama.svg" height="28" alt="Ollama">
-  <img src="assets/badges/pytorch.svg" height="28" alt="PyTorch">
-  <img src="assets/badges/tensorflow.svg" height="28" alt="TensorFlow">
-  <img src="assets/badges/scikit-learn.svg" height="28" alt="scikit-learn">
-  <img src="assets/badges/xgboost.svg" height="28" alt="XGBoost">
-  <img src="assets/badges/pandas.svg" height="28" alt="pandas">
-  <img src="assets/badges/numpy.svg" height="28" alt="NumPy">
+<p align="center">
+  <img src="assets/stack/pytorch.svg" width="40" height="40" alt="PyTorch" title="PyTorch">
+  <img src="assets/stack/tensorflow.svg" width="40" height="40" alt="TensorFlow" title="TensorFlow">
+  <img src="assets/stack/scikitlearn.svg" width="40" height="40" alt="scikit-learn" title="scikit-learn">
+  <img src="assets/stack/xgboost.svg" width="40" height="40" alt="XGBoost" title="XGBoost">
+  <img src="assets/stack/pandas.svg" width="40" height="40" alt="pandas" title="pandas">
+  <img src="assets/stack/numpy.svg" width="40" height="40" alt="NumPy" title="NumPy">
+  <img src="assets/stack/opencv.svg" width="40" height="40" alt="OpenCV" title="OpenCV">
 </p>
 
-**Web & mobile**
+<p align="center"><img src="assets/stack/ai-native.svg" width="272" alt="AI-native development"></p>
 
-<p>
-  <img src="assets/badges/react.svg" height="28" alt="React">
-  <img src="assets/badges/next-js.svg" height="28" alt="Next.js">
-  <img src="assets/badges/fastapi.svg" height="28" alt="FastAPI">
-  <img src="assets/badges/spring-boot.svg" height="28" alt="Spring Boot">
-  <img src="assets/badges/flutter.svg" height="28" alt="Flutter">
-  <img src="assets/badges/firebase.svg" height="28" alt="Firebase">
-  <img src="assets/badges/tailwind-css.svg" height="28" alt="Tailwind CSS">
-  <img src="assets/badges/vite.svg" height="28" alt="Vite">
-  <img src="assets/badges/three-js.svg" height="28" alt="Three.js">
-  <img src="assets/badges/jetpack-compose.svg" height="28" alt="Jetpack Compose">
-  <img src="assets/badges/health-connect.svg" height="28" alt="Health Connect">
-  <img src="assets/badges/pyqt6.svg" height="28" alt="PyQt6">
+<p align="center">
+  <img src="assets/stack/claudecode.svg" width="40" height="40" alt="Claude Code" title="Claude Code">
+  <img src="assets/stack/codex.svg" width="40" height="40" alt="Codex" title="Codex">
+  <img src="assets/stack/antigravity.svg" width="40" height="40" alt="Antigravity" title="Antigravity">
+  <img src="assets/stack/t3code.svg" width="40" height="40" alt="T3 Code" title="T3 Code">
+  <img src="assets/stack/opencode.svg" width="40" height="40" alt="OpenCode" title="OpenCode">
+  <img src="assets/stack/lmstudio.svg" width="40" height="40" alt="LM Studio" title="LM Studio">
 </p>
 
-**Infrastructure & tools**
+<p align="center"><img src="assets/stack/languages.svg" width="139" alt="Languages"></p>
 
-<p>
-  <img src="assets/badges/postgresql.svg" height="28" alt="PostgreSQL">
-  <img src="assets/badges/sqlite.svg" height="28" alt="SQLite">
-  <img src="assets/badges/redis.svg" height="28" alt="Redis">
-  <img src="assets/badges/upstash.svg" height="28" alt="Upstash">
-  <img src="assets/badges/minio.svg" height="28" alt="MinIO">
-  <img src="assets/badges/docker.svg" height="28" alt="Docker">
-  <img src="assets/badges/cloudflare-workers.svg" height="28" alt="Cloudflare Workers">
-  <img src="assets/badges/vercel.svg" height="28" alt="Vercel">
-  <img src="assets/badges/git.svg" height="28" alt="Git">
-  <img src="assets/badges/github-actions.svg" height="28" alt="GitHub Actions">
-  <img src="assets/badges/pytest.svg" height="28" alt="pytest">
-  <img src="assets/badges/figma.svg" height="28" alt="Figma">
-  <img src="assets/badges/blender.svg" height="28" alt="Blender">
-  <img src="assets/badges/unity.svg" height="28" alt="Unity">
+<p align="center">
+  <img src="assets/stack/python.svg" width="40" height="40" alt="Python" title="Python">
+  <img src="assets/stack/typescript.svg" width="40" height="40" alt="TypeScript" title="TypeScript">
+  <img src="assets/stack/javascript.svg" width="40" height="40" alt="JavaScript" title="JavaScript">
+  <img src="assets/stack/java.svg" width="40" height="40" alt="Java" title="Java">
+  <img src="assets/stack/kotlin.svg" width="40" height="40" alt="Kotlin" title="Kotlin">
+  <img src="assets/stack/dart.svg" width="40" height="40" alt="Dart" title="Dart">
+  <img src="assets/stack/html5.svg" width="40" height="40" alt="HTML" title="HTML">
+  <img src="assets/stack/css3.svg" width="40" height="40" alt="CSS" title="CSS">
+  <img src="assets/stack/sql.svg" width="40" height="40" alt="SQL" title="SQL">
+  <img src="assets/stack/bash.svg" width="40" height="40" alt="Shell" title="Shell">
 </p>
 
-<details>
-<summary>More frameworks, libraries & tooling</summary>
+<p align="center"><img src="assets/stack/web.svg" width="172" alt="Web &amp; mobile"></p>
 
-<p>
-  <img src="assets/badges/langsmith.svg" height="28" alt="LangSmith">
-  <img src="assets/badges/chromadb.svg" height="28" alt="ChromaDB">
-  <img src="assets/badges/llama.svg" height="28" alt="Llama">
-  <img src="assets/badges/tensorflow-lite.svg" height="28" alt="TensorFlow Lite">
-  <img src="assets/badges/ultralytics-yolo.svg" height="28" alt="Ultralytics YOLO">
-  <img src="assets/badges/matplotlib.svg" height="28" alt="Matplotlib">
-  <img src="assets/badges/seaborn.svg" height="28" alt="Seaborn">
-  <img src="assets/badges/scipy.svg" height="28" alt="SciPy">
-  <img src="assets/badges/opencv.svg" height="28" alt="OpenCV">
-  <img src="assets/badges/pillow.svg" height="28" alt="Pillow">
-  <img src="assets/badges/sqlalchemy.svg" height="28" alt="SQLAlchemy">
-  <img src="assets/badges/pydantic.svg" height="28" alt="Pydantic">
-  <img src="assets/badges/pgvector.svg" height="28" alt="pgvector">
-  <img src="assets/badges/node-js.svg" height="28" alt="Node.js">
-  <img src="assets/badges/riverpod.svg" height="28" alt="Riverpod">
-  <img src="assets/badges/playwright.svg" height="28" alt="Playwright">
-  <img src="assets/badges/vitest.svg" height="28" alt="Vitest">
-  <img src="assets/badges/storybook.svg" height="28" alt="Storybook">
-  <img src="assets/badges/ruff.svg" height="28" alt="Ruff">
-  <img src="assets/badges/maven.svg" height="28" alt="Maven">
-  <img src="assets/badges/gradle.svg" height="28" alt="Gradle">
-  <img src="assets/badges/pnpm.svg" height="28" alt="pnpm">
-  <img src="assets/badges/uv.svg" height="28" alt="uv">
-  <img src="assets/badges/zod.svg" height="28" alt="Zod">
-  <img src="assets/badges/react-query.svg" height="28" alt="React Query">
-  <img src="assets/badges/react-flow.svg" height="28" alt="React Flow">
-  <img src="assets/badges/ant-design.svg" height="28" alt="Ant Design">
-  <img src="assets/badges/framer-motion.svg" height="28" alt="Framer Motion">
-  <img src="assets/badges/celery.svg" height="28" alt="Celery">
-  <img src="assets/badges/alembic.svg" height="28" alt="Alembic">
-  <img src="assets/badges/openapi.svg" height="28" alt="OpenAPI">
-  <img src="assets/badges/aws-sdk.svg" height="28" alt="AWS SDK">
-  <img src="assets/badges/beautiful-soup.svg" height="28" alt="Beautiful Soup">
-  <img src="assets/badges/tkinter.svg" height="28" alt="Tkinter">
-  <img src="assets/badges/requests.svg" height="28" alt="requests">
-  <img src="assets/badges/httpx.svg" height="28" alt="HTTPX">
-  <img src="assets/badges/junit.svg" height="28" alt="JUnit">
-  <img src="assets/badges/lombok.svg" height="28" alt="Lombok">
+<p align="center">
+  <img src="assets/stack/react.svg" width="40" height="40" alt="React" title="React">
+  <img src="assets/stack/nextjs.svg" width="40" height="40" alt="Next.js" title="Next.js">
+  <img src="assets/stack/fastapi.svg" width="40" height="40" alt="FastAPI" title="FastAPI">
+  <img src="assets/stack/spring.svg" width="40" height="40" alt="Spring Boot" title="Spring Boot">
+  <img src="assets/stack/flutter.svg" width="40" height="40" alt="Flutter" title="Flutter">
+  <img src="assets/stack/firebase.svg" width="40" height="40" alt="Firebase" title="Firebase">
+  <img src="assets/stack/tailwindcss.svg" width="40" height="40" alt="Tailwind CSS" title="Tailwind CSS">
+  <img src="assets/stack/vitejs.svg" width="40" height="40" alt="Vite" title="Vite">
+  <img src="assets/stack/threejs.svg" width="40" height="40" alt="Three.js" title="Three.js">
 </p>
 
-[Full technology inventory](docs/technology-inventory.md), including additional detected languages and dependencies.
+<p align="center"><img src="assets/stack/infrastructure.svg" width="283" alt="Infrastructure &amp; tools"></p>
 
-</details>
+<p align="center">
+  <img src="assets/stack/docker.svg" width="40" height="40" alt="Docker" title="Docker">
+  <img src="assets/stack/minio.svg" width="40" height="40" alt="MinIO" title="MinIO">
+  <img src="assets/stack/cloudflareworkers.svg" width="40" height="40" alt="Cloudflare Workers" title="Cloudflare Workers">
+  <img src="assets/stack/vercel.svg" width="40" height="40" alt="Vercel" title="Vercel">
+  <img src="assets/stack/git.svg" width="40" height="40" alt="Git" title="Git">
+  <img src="assets/stack/githubactions.svg" width="40" height="40" alt="GitHub Actions" title="GitHub Actions">
+  <img src="assets/stack/pytest.svg" width="40" height="40" alt="pytest" title="pytest">
+  <img src="assets/stack/figma.svg" width="40" height="40" alt="Figma" title="Figma">
+  <img src="assets/stack/blender.svg" width="40" height="40" alt="Blender" title="Blender">
+  <img src="assets/stack/unity.svg" width="40" height="40" alt="Unity" title="Unity">
+</p>
 
-## Connect with me
+<p align="center"><img src="assets/stack/connect.svg" width="205" alt="Connect with me"></p>
 
-<p>
+<p align="center">
   <a href="https://onurerguden.dev"><img src="assets/badges/connect-portfolio.svg" height="28" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/onurerguden/"><img src="assets/badges/connect-linkedin.svg" height="28" alt="LinkedIn"></a>
   <a href="https://github.com/onurerguden"><img src="assets/badges/connect-github.svg" height="28" alt="GitHub"></a>
@@ -141,27 +100,13 @@ I'm Onur Ergüden, an AI engineer. I build LLM applications end to end: retrieva
   <a href="mailto:onurerguden5@gmail.com"><img src="assets/badges/connect-email.svg" height="28" alt="Email"></a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=onurerguden&amp;label=Profile%20views&amp;color=235a83&amp;style=flat-square" alt="Profile views counter" height="20">
-
-## GitHub activity
-
-<p>
-  <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/activity-narrow-dark.svg"><source media="(max-width: 600px)" srcset="assets/activity-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" width="400" alt="GitHub activity: stars, commits in the last year, pull requests and merged pull requests"></picture>
-  <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/code-languages-narrow-dark.svg"><source media="(max-width: 600px)" srcset="assets/code-languages-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/code-languages-dark.svg"><img src="assets/code-languages-light.svg" width="400" alt="Code-size distribution of languages in my public repositories"></picture>
-</p>
-
-<sub>Updated daily. Language percentages describe repository code, not skill levels. [About these visuals](docs/profile-visuals.md).</sub>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/contribution-snake-soft-dark.svg">
-  <img src="assets/contribution-snake-soft-light.svg" width="100%" alt="A soft, rounded snake with dot eyes and a small forked tongue eats contribution squares and gradually grows. Reduced-motion preference stops the animation.">
-</picture>
-
-## Background
+<p align="center"><img src="https://komarev.com/ghpvc/?username=onurerguden&amp;label=Profile%20views&amp;color=235a83&amp;style=flat-square" alt="Profile views counter" height="20"></p>
 
 <details>
-<summary>Experience, education & research</summary>
+<summary><strong>Background &amp; research</strong></summary>
 
+
+- **ASTRO8 AI Academy · AI Instructor**. I teach IT teams about LLMs and AI-assisted software development.
 - **Future Is Now · Software & AI Engineer**, September 2026–present. Previously part-time, June–August 2026, and an intern, April–June 2026. Client-facing AI applications, LangChain/LangGraph workflows and Qdrant-based retrieval.
 - **VBT Software · Software Engineering Intern**, August–September 2025. Spring Boot, React, TypeScript and PostgreSQL in Scrum-based sprints.
 - **BMC Otomotiv · Software Engineering Intern**, July–August 2025. SAP ABAP applications for intern management and warehouse inventory.
@@ -170,12 +115,8 @@ I'm Onur Ergüden, an AI engineer. I build LLM applications end to end: retrieva
 
 **Google AI & Technology Academy graduate**, 2026 · Deep Learning training
 
-Co-author of [Two-layered artificial intelligence system to assess and forecast the safety level of drinking water resources](https://dergipark.org.tr/en/pub/ijea/article/1909728). *International Journal of Engineering Approaches*, 3(2), 12–19. 21 December 2026. [DOI 10.66160/ijea.1909728](https://doi.org/10.66160/ijea.1909728) · [Research overview](https://onurerguden.dev/en/research) · [Google Scholar](https://scholar.google.com/citations?user=R-zan3cAAAAJ) · [ORCID](https://orcid.org/0009-0001-3636-483X) · [DergiPark profile](https://dergipark.org.tr/en/pub/@onur-erguden)
+[Research overview](https://onurerguden.dev/en/research) · [Google Scholar](https://scholar.google.com/citations?user=R-zan3cAAAAJ) · [ORCID](https://orcid.org/0009-0001-3636-483X) · [DergiPark profile](https://dergipark.org.tr/en/pub/@onur-erguden)
 
 Turkish (native) · English (C1)
 
 </details>
-
-Away from the keyboard, I'm usually playing basketball or tennis, or reading.
-
-For project details or a copy of my CV: [onurerguden.dev](https://onurerguden.dev) · [Email me](mailto:onurerguden5@gmail.com).

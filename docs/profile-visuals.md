@@ -1,8 +1,8 @@
 # Profile visuals
 
-The profile follows the portfolio palette: navy, ice blue and lime, with readable light-mode variants and native technology logo colors. All displayed SVGs live in this repository.
+The profile opens with a pixel illustration of my desk. The window follows the viewer’s color scheme. The ferry, clock, cat and terminal are illustrations. Only the contribution route uses GitHub data.
 
-The static engineering drawing has separate wide (900 × 96) and narrow (450 × 96) compositions. Names, the professional title, project descriptions and links remain selectable Markdown text.
+Run `python3 scripts/desk.py` from the repository root to compose both desk SVGs from the decorated snakes and the six local Dock icons. No live API or portfolio deployment is needed. The snake’s reduced-motion rule covers the entire scene. The daily workflow still generates the standalone cards for compatibility, but the README omits them.
 
 ## Automated assets
 
@@ -26,7 +26,7 @@ If the expected upstream SVG structure changes, decoration fails rather than sil
 
 ## Technology badges and connections
 
-The profile uses local, readable SVG badges with brand colors and [Simple Icons](https://github.com/simple-icons/simple-icons) 16.34.0 where available. Simple generic symbols cover tools without an available brand icon. Its license is included in `assets/badges/SIMPLE-ICONS-LICENSE`. Earlier Skill Icons assets retain their MIT license in `assets/tech/LICENSE`.
+The centered icon rows use [Devicon](https://github.com/devicons/devicon) 2.18.0 and [Lobe Icons](https://github.com/lobehub/lobe-icons) 1.107.0 with their MIT notices in `assets/stack`. T3 Code and SQL use original pixel lettering. Qdrant, MinIO and XGBoost reuse the existing badge artwork. The connection links use local SVG badges with brand colors and [Simple Icons](https://github.com/simple-icons/simple-icons) 16.34.0 where available. Simple generic symbols cover tools without an available brand icon. Its license is included in `assets/badges/SIMPLE-ICONS-LICENSE`. Earlier Skill Icons assets retain their MIT license in `assets/tech/LICENSE`.
 
 The [full technology inventory](technology-inventory.md) is a dated snapshot of accessible personal and organization repositories, dependency manifests, import statements, and the published portfolio/CV. Private project names, files, code and credentials stay out of this repository. This inventory is separate from the daily public-repository language widget.
 
